@@ -5,7 +5,7 @@ import { Reference } from './s2agTypes';
 
 export const SEMANTIC_SCHOLAR_BATCH_URL = 'https://api.semanticscholar.org/graph/v1/paper/batch'
 // Get details for multiple papers at once
-const apiKeyHeaders = (apiKey: string) =>
+export const apiKeyHeaders = (apiKey: string) =>
 	apiKey ? { 'x-api-key': apiKey } : {}
 
 export const getBatchItems = async (paperIds: string[], debugMode = false, apiKey = ''): Promise<Reference[]> => {
