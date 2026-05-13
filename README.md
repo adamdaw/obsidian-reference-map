@@ -170,4 +170,13 @@ If you want to configure the style of the view you can use the [Obsidian-style-s
 
 The settings tab contains options to configure the behaviour of the plugin.
 
+### Semantic Scholar API Key (this fork)
+
+This fork adds optional Semantic Scholar API key support to avoid rate limiting on unauthenticated requests. To use it:
+
+1. Request a free API key at [https://www.semanticscholar.org/product/api](https://www.semanticscholar.org/product/api)
+2. Paste the key into **Settings → Reference Map → Semantic Scholar API → API Key**
+
+The key is stored in `.obsidian/plugins/reference-map/data.json` under the field `semanticScholarApiKey`. If you track your vault in git, add this file to `.gitignore` to avoid committing the key.
+
 **Please feel free to open an issue if you find any bugs or have any suggestions at [GitHub Issues Page](https://github.com/anoopkcn/obsidian-reference-map/issues)**
